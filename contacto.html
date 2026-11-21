@@ -11,6 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="CSS/header.css">
 
   <style>
     :root {
@@ -427,10 +428,146 @@
         margin-bottom: 12px;
       }
     }
+
+/* =========================================
+   FRANJA DE CONTACTO POR CORREO
+========================================= */
+
+.contacto-email {
+    width: calc(100% - 8.4%);
+    max-width: 1235px;
+    min-height: 92px;
+    margin: 0 auto 24px;
+    padding: 16px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 32px;
+
+    background: linear-gradient(110deg, #e5f4ff, #edf8ff);
+    border: 1px solid #a9dcff;
+    border-radius: 19px;
+    box-sizing: border-box;
+}
+
+/* Ícono de correo */
+
+.email-icono {
+    width: 62px;
+    height: 62px;
+    flex: 0 0 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #087da5;
+    background: #c9eaff;
+    border-radius: 13px;
+}
+
+.email-icono span {
+    font-size: 39px;
+    line-height: 1;
+}
+
+/* Línea divisoria */
+
+.email-separador {
+    width: 2px;
+    height: 46px;
+    flex: 0 0 2px;
+    background: #1684bc;
+}
+
+/* Texto */
+
+.email-mensaje {
+    flex: 1;
+    min-width: 0;
+    color: #153b60;
+}
+
+.email-mensaje strong {
+    display: block;
+    margin-bottom: 3px;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.email-mensaje p {
+    margin: 0;
+    font-size: 18px;
+    line-height: 1.5;
+    color: #294866;
+}
+
+.email-mensaje a {
+    color: #075d8c;
+    font-weight: 800;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.email-mensaje a:hover {
+    color: #0096c7;
+}
+
+/* Adaptación para celulares */
+
+@media (max-width: 650px) {
+    .contacto-email {
+        width: 90%;
+        padding: 18px;
+        gap: 14px;
+        border-radius: 15px;
+    }
+
+    .email-icono {
+        width: 45px;
+        height: 45px;
+        flex-basis: 45px;
+    }
+
+    .email-icono span {
+        font-size: 29px;
+    }
+
+    .email-separador {
+        height: 55px;
+    }
+
+    .email-mensaje strong {
+        font-size: 14px;
+    }
+
+    .email-mensaje p {
+        font-size: 13px;
+        overflow-wrap: anywhere;
+    }
+}
+
   </style>
 </head>
 
 <body>
+  <header class="uegp-header" id="top">
+    <a class="uegp-brand" href="index.html" aria-label="U.E.G.P. N.º 172, inicio">
+        <img src="ASSETS/img/logo-institucional-circular.png" alt="Emblema circular institucional">
+
+        <span class="uegp-brand-copy">
+            <strong>Asociación Civil Prof. Gustavo Martínez Campos</strong>
+            <span>U.E.G.P. 172 - DEOLINDO BITTEL</span>
+        </span>
+    </a>
+
+    <nav class="uegp-menu" aria-label="Navegación principal">
+        <a href="index.html#top">Inicio</a>
+        <a href="index.html#institucion">Institucional</a>
+        <a href="inscripciones.html">Inscripciones</a>
+        <a class="active" href="contacto.html">Contacto</a>
+    </nav>
+</header>
+
   <main>
     <section class="contacto-portada">
       <div class="etiqueta">Institución · Contacto</div>
@@ -500,6 +637,26 @@
         </div>
       </article>
     </section>
+
+<!-- CONTACTO ALTERNATIVO POR CORREO -->
+<div class="contacto-email">
+    <div class="email-icono">
+        <span>✉</span>
+    </div>
+
+    <div class="email-separador"></div>
+
+    <div class="email-mensaje">
+        <strong>¿Preferís comunicarte por correo electrónico?</strong>
+        <p>
+            Escribinos a
+            <a href="mailto:ns.uegp172@asocgustavomc.com">
+                ns.uegp172@asocgustavomc.com
+            </a>
+            y te responderemos a la brevedad.
+        </p>
+    </div>
+</div>
 
     <a class="volver" href="index.html">
       ← Volver al inicio

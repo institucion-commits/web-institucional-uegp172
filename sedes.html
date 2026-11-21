@@ -486,23 +486,113 @@ function clean(value) {
 function isAdmin(s) {
   return /administrativa|administración/i.test((s.nivel || "") + " " + (s.nombre || ""));
 }
+
 function cardHtml(s, i) {
   const address = clean(s.domicilio) || "Domicilio pendiente de completar";
   const name = clean(s.nombre) || (isAdmin(s) ? "Sede administrativa" : "Sede pendiente de identificar");
+  const normalizedName = name.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
   const link = s.maps || googleSearch(address);
+
+
+
+  // Fotografías reales de las sedes institucionales
+  let photo = illustrativePhotos[i % illustrativePhotos.length];
+
+  if (name.includes("274")) {
+    photo = "ASSETS/img/SEDES/foto-sede-274.jpeg";
+
+  } else if (name.includes("518")) {
+    photo = "ASSETS/img/SEDES/foto-sede-518.png";
+
+  } else if (name.includes("75")) {
+    photo = "ASSETS/img/SEDES/foto-sede-75.png";
+
+  } else if (name.toLowerCase().includes("punto digital")) {
+    photo = "ASSETS/img/SEDES/foto-punto-digital.png";
+
+  } else if (name.includes("747")) {
+    photo = "ASSETS/img/SEDES/foto-sede-747.png";
+
+  } else if (name.includes("423")) {
+  photo = "ASSETS/img/SEDES/foto-sede-423.png";
+  
+  } else if (name.includes("242")) {
+  photo = "ASSETS/img/SEDES/foto-sede-242.png";
+
+} else if (name.toLowerCase().includes("cic san josé")) {
+  photo = "ASSETS/img/SEDES/foto-cic-san-jose.png";
+
+  } else if (name.toLowerCase().includes("los cisnes")) {
+  photo = "ASSETS/img/SEDES/foto-los-cisnes.png";
+
+} else if (name.toLowerCase().includes("ñandejara") || name.toLowerCase().includes("nandejara")) {
+  photo = "ASSETS/img/SEDES/foto-nandejara.png";
+
+  } else if (
+  name.toLowerCase().includes("césar gauto") ||
+  name.toLowerCase().includes("cesar gauto")
+) {
+  photo = "ASSETS/img/SEDES/foto-cesar-gauto.png";
+
+} else if (name.includes("848")) {
+  photo = "ASSETS/img/SEDES/foto-sede-848.png";
+
+
+} else if (name.toLowerCase().includes("ciudad justa")) {
+  photo = "ASSETS/img/SEDES/foto-ciudad-justa.png";
+
+} else if (name.toLowerCase().includes("capilla san josé obrero") ||
+           name.toLowerCase().includes("capilla san jose obrero")) {
+  photo = "ASSETS/img/SEDES/foto-capilla-san-jose-obrero.png";
+
+} else if (name.includes("785")) {
+  photo = "ASSETS/img/SEDES/foto-sede-785.png";
+
+} else if (name.includes("842")) {
+  photo = "ASSETS/img/SEDES/foto-sede-842.png";
+
+} else if (name.includes("1031")) {
+  photo = "ASSETS/img/SEDES/foto-sede-1031.png";
+
+} else if (name.toLowerCase().includes("ministerio luz y esperanza")) {
+  photo = "ASSETS/img/SEDES/foto-ministerio-luz-esperanza.png";
+
+} else if (name.toLowerCase().includes("veirav")) {
+  photo = "ASSETS/img/SEDES/foto-biblioteca-veirave.png";
+
+} else if (normalizedName.includes("pueyrredon")) {
+  photo = "ASSETS/img/SEDES/foto-pueyrredon-840.png";
+
+} else if (normalizedName.includes("vicente lopez vicuna")) {
+  photo = "ASSETS/img/SEDES/foto-vicente-lopez-vicuna.png";
+
+  } else if (isAdmin(s)) {
+    photo = "ASSETS/img/SEDES/foto-sede-administrativa.png";
+  }
+
   return `<article class="site-card">
-    <img class="site-photo" src="${illustrativePhotos[i % illustrativePhotos.length]}" alt="Imagen ilustrativa de un establecimiento educativo" loading="lazy">
+
+    <img class="site-photo"
+         src="${photo}"
+         alt="Fotografía de ${esc(name)}"
+         loading="lazy">
+
     <div class="site-info">
       <div class="site-type">${esc(isAdmin(s) ? "Sede administrativa" : "Anexo")}</div>
       <h3>${esc(name)}</h3>
       <p class="address">${esc(address)}</p>
+
       <div class="details">
         ${s.horario ? `<span>◷ <span>${esc(s.horario)}</span></span>` : ""}
         ${s.responsable ? `<span>♙ <span><b>Responsable:</b> ${esc(s.responsable)}</span></span>` : ""}
-        ${s.carreras ? `<span class="propuestas"><span><b>Propuestas:</b> ${esc(clean(s.carreras).replace(/\\n/g, " · "))}</span></span>` : ""}
+        ${s.carreras ? `<span class="propuestas"><span><b>Propuestas:</b> ${esc(clean(s.carreras).replace(/\n/g, " · "))}</span></span>` : ""}
       </div>
-      <a class="card-map" href="${esc(link)}" target="_blank" rel="noopener noreferrer">Ver en el mapa <span>⟶</span></a>
+
+      <a class="card-map" href="${esc(link)}" target="_blank" rel="noopener noreferrer">
+        Ver en el mapa <span>⟶</span>
+      </a>
     </div>
+
   </article>`;
 }
 
