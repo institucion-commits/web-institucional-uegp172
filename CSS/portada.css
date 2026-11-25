@@ -1,1 +1,14 @@
 /* Los estilos de portada están centralizados en style.css para evitar reglas duplicadas. */
+
+
+/* Franja compacta de fechas importantes en Inicio */
+.fecha-inscripcion-home{display:flex;align-items:center;gap:15px;width:calc(100% - 8%);max-width:1320px;margin:18px auto 28px;padding:13px 18px;background:#eaf4fb;border:1px solid #d5e7f4;border-radius:11px;color:#12375d;box-shadow:0 3px 12px rgba(14,55,91,.05)}
+.fecha-inscripcion-icono{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:50%;background:#d7eaf8;color:#07569b;font-size:23px}
+.fecha-inscripcion-texto{flex:1;min-width:0}
+.fecha-inscripcion-texto>span{font-size:8px;letter-spacing:1.7px;font-weight:700;color:#52728d}
+.fecha-inscripcion-texto h2{margin:2px 0 3px;font-size:16px;color:#082f59}
+.fecha-inscripcion-texto p{margin:0;font-size:12px;line-height:1.45;color:#234866}
+.fecha-inscripcion-texto small{display:block;margin-top:2px;font-size:10px;color:#536f86}
+.fecha-inscripcion-home>a{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;padding:9px 13px;border-radius:22px;background:#0b477b;color:#fff;text-decoration:none;font-size:10px;font-weight:700}
+.fecha-inscripcion-home>a span{font-size:15px}
+@media(max-width:650px){.fecha-inscripcion-home{width:calc(100% - 30px);align-items:flex-start;flex-wrap:wrap;gap:10px;margin:14px auto 22px;padding:12px}.fecha-inscripcion-icono{width:36px;height:36px;flex-basis:36px;font-size:20px}.fecha-inscripcion-texto{flex:1 1 calc(100% - 48px)}.fecha-inscripcion-texto h2{font-size:15px}.fecha-inscripcion-texto p{font-size:11px}.fecha-inscripcion-texto small{font-size:10px}.fecha-inscripcion-home>a{margin-left:46px}}

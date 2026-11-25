@@ -483,3 +483,15 @@
     align-self: center;
     margin-left: 0;
 }
+
+
+/* Ajuste: las tarjetas deben quedar debajo de la franja de fechas,
+   sin superponerse al banner ni al aviso de inscripciones. */
+.tarjetas-acceso {
+    margin-top: 0 !important;
+}
+@media (max-width: 650px) {
+    .tarjetas-acceso {
+        margin: 0 16px 38px !important;
+    }
+}
