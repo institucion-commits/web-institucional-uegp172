@@ -495,3 +495,95 @@
         margin: 0 16px 38px !important;
     }
 }
+
+/* CORREGIR PROPORCIONES DE IMÁGENES DE LAS TARJETAS */
+
+.tarjeta-foto {
+    overflow: hidden;
+}
+
+.tarjeta-foto img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* CORREGIR ESPACIO Y DISTRIBUCIÓN DEL TEXTO */
+
+.tarjeta-contenido {
+    width: 82%;
+    padding: 22px 18px 22px 36px;
+    clip-path: polygon(0 0, 82% 0, 100% 100%, 0 100%);
+}
+
+.tarjeta h3 {
+    max-width: 100%;
+    font-size: clamp(23px, 1.8vw, 32px);
+    line-height: 1.08;
+    overflow-wrap: normal;
+    word-break: normal;
+}
+
+.tarjeta p {
+    max-width: 90%;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.tarjeta-enlace {
+    gap: 14px;
+    white-space: nowrap;
+}
+
+@media (max-width: 1050px) {
+    .tarjeta-contenido {
+        width: 84%;
+        padding-left: 20px;
+    }
+
+    .tarjeta h3 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 680px) {
+    .tarjeta-contenido {
+        width: 82%;
+        padding: 20px 12px 18px 23px;
+    }
+
+    .tarjeta h3 {
+        font-size: 26px;
+    }
+
+    .tarjeta p {
+        max-width: 90%;
+        font-size: 13px;
+    }
+}
+
+/* HACER CLICKEABLE TODA LA TARJETA DE NOVEDADES */
+
+.bloque-novedades .noticia {
+    position: relative;
+    cursor: pointer;
+}
+
+.bloque-novedades .noticia a {
+    position: static;
+}
+
+.bloque-novedades .noticia a::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    cursor: pointer;
+}
+
+/* Efecto visual al pasar el mouse */
+.bloque-novedades .noticia:hover {
+    cursor: pointer;
+}

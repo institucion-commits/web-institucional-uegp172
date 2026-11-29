@@ -1,14 +1,609 @@
-/* Los estilos de portada están centralizados en style.css para evitar reglas duplicadas. */
+
+/* =========================================
+   BANNER DESTACADO - INSCRIPCIONES 2027
+   ========================================= */
+
+.fecha-inscripcion-home {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    grid-template-columns: 105px minmax(0, 1fr) 300px;
+    align-items: center;
+    gap: 28px;
+
+    width: 100%;
+    max-width: none;
+    min-height: 330px;
+    margin: 18px 0 28px;
+    padding: 40px clamp(30px, 5vw, 90px);
+
+    color: #fff;
+    background: linear-gradient(110deg, #07375e, #07547c);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 16px 35px rgba(8, 47, 85, .16);
+}
+
+/* Fotografía institucional */
+
+.fecha-inscripcion-home::before {
+    content: "";
+    position: absolute;
+    z-index: -2;
+    top: 0;
+    right: 0;
+    width: 43%;
+    height: 100%;
+    background:
+        linear-gradient(90deg, #07375e 0%, rgba(7,55,94,.45) 100%),
+        url("../ASSETS/img/portada-escuela518.png") center / cover no-repeat;
+}
+
+/* Curva turquesa */
+
+.fecha-inscripcion-home::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: -35%;
+    right: 35%;
+    width: 150px;
+    height: 175%;
+    background: linear-gradient(180deg, #00cbb0, #078e91);
+    transform: rotate(-29deg);
+    border-radius: 50%;
+}
+
+/* Icono */
+
+.fecha-inscripcion-icono {
+    width: 100px;
+    height: 100px;
+    display: grid;
+    place-items: center;
+    border-radius: 28px;
+    background: #079b9b;
+    color: #fff;
+    font-size: 48px;
+}
+
+/* Texto */
+
+.fecha-inscripcion-texto {
+    min-width: 0;
+}
+
+.fecha-inscripcion-texto > span {
+    display: none;
+}
+
+.fecha-inscripcion-texto h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(38px, 4.2vw, 65px);
+    line-height: 1.05;
+    margin: 0 0 26px;
+    color: #fff;
+}
+
+.fecha-inscripcion-texto h2 span {
+    color: #00d3b4;
+}
+
+.fecha-inscripcion-texto p {
+    margin: 0;
+    color: #e0edf7;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.fecha-inscripcion-texto small {
+    display: block;
+    margin-top: 8px;
+    color: #e0edf7;
+    font-size: 14px;
+}
+
+/* Fechas */
+
+.fecha-inscripcion-texto p,
+.fecha-inscripcion-texto small {
+    padding-left: 16px;
+    border-left: 2px solid #00cbb0;
+}
+
+/* Botón */
+
+.fecha-inscripcion-home > a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px 15px 13px 22px;
+    background: #fff;
+    color: #083b66;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 800;
+    white-space: normal;
+    box-shadow: 0 6px 0 #00c5a5;
+    transition: transform .25s ease;
+}
+
+.fecha-inscripcion-home > a:hover {
+    transform: translateY(-4px);
+}
+
+.fecha-inscripcion-home > a span {
+    display: grid;
+    place-items: center;
+    width: 50px;
+    height: 50px;
+    flex: 0 0 50px;
+    border-radius: 50%;
+    background: #079b9b;
+    color: #fff;
+    font-size: 28px;
+}
+
+/* Tablet */
+
+@media (max-width: 1050px) {
+    .fecha-inscripcion-home {
+        grid-template-columns: 75px minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .fecha-inscripcion-icono {
+        width: 72px;
+        height: 72px;
+    }
+
+    .fecha-inscripcion-home > a {
+        grid-column: 2;
+        max-width: 330px;
+    }
+}
+
+/* Celular */
+
+@media (max-width: 650px) {
+    .fecha-inscripcion-home {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        min-height: auto;
+        margin: 12px 0 24px;
+        padding: 28px 22px;
+        border-radius: 16px;
+    }
+
+    
+/* FOTOGRAFÍA CON DEGRADADO HACIA EL AZUL */
 
 
-/* Franja compacta de fechas importantes en Inicio */
-.fecha-inscripcion-home{display:flex;align-items:center;gap:15px;width:calc(100% - 8%);max-width:1320px;margin:18px auto 28px;padding:13px 18px;background:#eaf4fb;border:1px solid #d5e7f4;border-radius:11px;color:#12375d;box-shadow:0 3px 12px rgba(14,55,91,.05)}
-.fecha-inscripcion-icono{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:50%;background:#d7eaf8;color:#07569b;font-size:23px}
-.fecha-inscripcion-texto{flex:1;min-width:0}
-.fecha-inscripcion-texto>span{font-size:8px;letter-spacing:1.7px;font-weight:700;color:#52728d}
-.fecha-inscripcion-texto h2{margin:2px 0 3px;font-size:16px;color:#082f59}
-.fecha-inscripcion-texto p{margin:0;font-size:12px;line-height:1.45;color:#234866}
-.fecha-inscripcion-texto small{display:block;margin-top:2px;font-size:10px;color:#536f86}
-.fecha-inscripcion-home>a{display:inline-flex;align-items:center;gap:9px;white-space:nowrap;padding:9px 13px;border-radius:22px;background:#0b477b;color:#fff;text-decoration:none;font-size:10px;font-weight:700}
-.fecha-inscripcion-home>a span{font-size:15px}
-@media(max-width:650px){.fecha-inscripcion-home{width:calc(100% - 30px);align-items:flex-start;flex-wrap:wrap;gap:10px;margin:14px auto 22px;padding:12px}.fecha-inscripcion-icono{width:36px;height:36px;flex-basis:36px;font-size:20px}.fecha-inscripcion-texto{flex:1 1 calc(100% - 48px)}.fecha-inscripcion-texto h2{font-size:15px}.fecha-inscripcion-texto p{font-size:11px}.fecha-inscripcion-texto small{font-size:10px}.fecha-inscripcion-home>a{margin-left:46px}}
+/* DEGRADADO FUERTE: AZUL INSTITUCIONAL HACIA LA FOTOGRAFÍA */
+
+.fecha-inscripcion-home::before {
+    content: "";
+    position: absolute;
+    z-index: -2;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            #073b63 0%,
+            #073b63 35%,
+            rgba(7, 59, 99, 0.98) 43%,
+            rgba(7, 59, 99, 0.88) 52%,
+            rgba(7, 59, 99, 0.55) 65%,
+            rgba(7, 59, 99, 0.15) 82%,
+            rgba(7, 59, 99, 0.05) 100%
+        ),
+        url("../ASSETS/img/portada-escuela518.png")
+        center 48% / cover no-repeat;
+}
+
+    .fecha-inscripcion-home::after {
+        display: none;
+    }
+
+    .fecha-inscripcion-icono {
+        width: 65px;
+        height: 65px;
+    }
+
+    .fecha-inscripcion-texto h2 {
+        font-size: 39px;
+        margin-bottom: 20px;
+    }
+
+    .fecha-inscripcion-home > a {
+        grid-column: 1;
+        max-width: 100%;
+        width: 100%;
+        font-size: 13px;
+    }
+}
+
+/* AJUSTE FINAL DEL BANNER DE INSCRIPCIONES */
+
+.fecha-inscripcion-home {
+    min-height: 316px;
+    height: 316px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+/* Eliminar la curva turquesa central */
+.fecha-inscripcion-home::after {
+    display: none;
+}
+
+/* Mantener la fotografía a la derecha */
+.fecha-inscripcion-home::before {
+    width: 43%;
+    height: 100%;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 1050px) {
+    .fecha-inscripcion-home {
+        height: auto;
+        min-height: 300px;
+    }
+}
+
+@media (max-width: 650px) {
+    .fecha-inscripcion-home {
+        height: auto;
+        min-height: auto;
+    }
+}
+
+
+/* AJUSTE DE ANCHO Y ALTURA DEL BANNER */
+
+.fecha-inscripcion-home {
+    width: 92%;
+    max-width: none;
+    height: 250px;
+    min-height: 250px;
+    margin: 18px auto 28px;
+    padding: 28px clamp(28px, 4vw, 65px);
+    border-radius: 18px;
+    box-sizing: border-box;
+}
+
+/* Mantener la fotografía proporcionada */
+.fecha-inscripcion-home::before {
+    height: 100%;
+    width: 43%;
+}
+
+/* Mantener el contenido centrado verticalmente */
+.fecha-inscripcion-icono,
+.fecha-inscripcion-texto,
+.fecha-inscripcion-home > a {
+    align-self: center;
+}
+
+/* Adaptación para pantallas medianas */
+@media (max-width: 1050px) {
+    .fecha-inscripcion-home {
+        width: 92%;
+        height: auto;
+        min-height: 250px;
+    }
+}
+
+/* Adaptación para celulares */
+@media (max-width: 650px) {
+    .fecha-inscripcion-home {
+        width: calc(100% - 30px);
+        height: auto;
+        min-height: auto;
+        margin: 14px auto 22px;
+        padding: 25px 20px;
+    }
+}
+
+
+/* BANNER DE INSCRIPCIONES - SIN FOTOGRAFÍAS NI DEGRADADOS */
+
+.fecha-inscripcion-home {
+    background: #073b63 !important;
+    background-image: none !important;
+    border: none;
+    color: #ffffff;
+}
+
+/* Eliminar fotografía y efectos decorativos */
+.fecha-inscripcion-home::before,
+.fecha-inscripcion-home::after {
+    content: none !important;
+    display: none !important;
+}
+
+/* Mantener el texto en blanco */
+.fecha-inscripcion-texto h2,
+.fecha-inscripcion-texto p,
+.fecha-inscripcion-texto small,
+.fecha-inscripcion-texto strong {
+    color: #ffffff;
+}
+
+/* Año destacado en turquesa */
+.fecha-inscripcion-texto h2 span {
+    color: #00d3b4;
+}
+
+/* FECHAS CON ICONOS SVG */
+
+.fecha-inscripcion-datos {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 30px;
+    margin-top: 18px;
+}
+
+.fecha-inscripcion-datos .fecha-dato {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 0;
+    border: none;
+}
+
+.fecha-icono {
+    width: 48px;
+    height: 48px;
+    flex: 0 0 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8ce9df;
+}
+
+.fecha-icono svg {
+    width: 44px;
+    height: 44px;
+    display: block;
+}
+
+.fecha-inscripcion-datos .fecha-dato strong {
+    display: block;
+    color: #fff;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.fecha-inscripcion-datos .fecha-dato p {
+    color: #dcebf6;
+    font-size: 15px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    line-height: 1.5;
+}
+
+@media (max-width: 650px) {
+    .fecha-inscripcion-datos {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* =====================================
+   BANNER INSCRIPCIONES - CELULAR
+   ===================================== */
+
+@media (max-width: 650px) {
+
+    .fecha-inscripcion-home {
+        display: grid;
+        grid-template-columns: 58px minmax(0, 1fr);
+        align-items: center;
+        gap: 12px;
+        width: calc(100% - 24px);
+        min-height: auto;
+        height: auto;
+        padding: 22px 18px;
+        margin: 12px auto 20px;
+        border-radius: 17px;
+    }
+
+    /* Icono a la izquierda */
+    .fecha-inscripcion-icono {
+        grid-column: 1;
+        grid-row: 1;
+        width: 56px;
+        height: 56px;
+        flex: none;
+        border-radius: 17px;
+        font-size: 29px;
+    }
+
+    /* Título al lado del icono */
+    .fecha-inscripcion-texto {
+        grid-column: 2;
+        grid-row: 1;
+        min-width: 0;
+    }
+
+    .fecha-inscripcion-texto h2 {
+        font-size: clamp(24px, 7vw, 31px);
+        line-height: 1.08;
+        letter-spacing: -0.5px;
+        margin: 0;
+    }
+
+    .fecha-inscripcion-texto > span {
+        display: none;
+    }
+
+    /* Fechas más compactas */
+    .fecha-inscripcion-datos {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        margin-top: 22px;
+    }
+
+    .fecha-inscripcion-datos .fecha-dato {
+        gap: 12px;
+    }
+
+    .fecha-icono {
+        width: 35px;
+        height: 35px;
+        flex-basis: 35px;
+    }
+
+    .fecha-icono svg {
+        width: 33px;
+        height: 33px;
+    }
+
+    .fecha-inscripcion-datos .fecha-dato strong {
+        font-size: 14px;
+        margin-bottom: 3px;
+    }
+
+    .fecha-inscripcion-datos .fecha-dato p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    /* Botón debajo, ocupando todo el ancho */
+    .fecha-inscripcion-home > a {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        width: 100%;
+        max-width: none;
+        margin: 5px 0 0;
+        padding: 9px 12px 9px 17px;
+        font-size: 12px;
+    }
+
+    .fecha-inscripcion-home > a span {
+        width: 40px;
+        height: 40px;
+        flex-basis: 40px;
+        font-size: 23px;
+    }
+}
+
+/* ==========================================
+   AJUSTE DEFINITIVO DEL BANNER EN CELULARES
+   ========================================== */
+
+@media (max-width: 650px) {
+
+    .fecha-inscripcion-home {
+        display: grid;
+        grid-template-columns: 56px minmax(0, 1fr);
+        align-items: center;
+        column-gap: 12px;
+        row-gap: 18px;
+
+        width: calc(100% - 24px);
+        height: auto;
+        min-height: auto;
+        padding: 20px 17px;
+        margin: 12px auto 20px;
+        box-sizing: border-box;
+    }
+
+    /* El contenedor del texto deja visibles
+       sus elementos dentro de la grilla */
+    .fecha-inscripcion-texto {
+        display: contents;
+    }
+
+    /* Icono principal */
+    .fecha-inscripcion-icono {
+        grid-column: 1;
+        grid-row: 1;
+
+        width: 56px;
+        height: 56px;
+        flex: none;
+        border-radius: 17px;
+        font-size: 29px;
+        align-self: center;
+    }
+
+    /* Título al lado del icono */
+    .fecha-inscripcion-texto h2 {
+        grid-column: 2;
+        grid-row: 1;
+
+        margin: 0;
+        text-align: left;
+        font-size: clamp(22px, 6.3vw, 27px);
+        line-height: 1.15;
+        letter-spacing: -0.5px;
+    }
+
+    .fecha-inscripcion-texto h2 span {
+        display: inline;
+    }
+
+    /* Fechas debajo, ocupando todo el ancho */
+    .fecha-inscripcion-datos {
+        grid-column: 1 / -1;
+        grid-row: 2;
+
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 13px;
+        width: 100%;
+        margin: 0;
+    }
+
+    .fecha-inscripcion-datos .fecha-dato {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .fecha-icono {
+        width: 35px;
+        height: 35px;
+        flex: 0 0 35px;
+    }
+
+    .fecha-icono svg {
+        width: 33px;
+        height: 33px;
+    }
+
+    .fecha-inscripcion-datos .fecha-dato strong {
+        font-size: 14px;
+        margin-bottom: 3px;
+    }
+
+    .fecha-inscripcion-datos .fecha-dato p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    /* Botón inferior */
+    .fecha-inscripcion-home > a {
+        grid-column: 1 / -1;
+        grid-row: 3;
+
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 8px 12px 8px 17px;
+        font-size: 12px;
+    }
+
+    .fecha-inscripcion-home > a span {
+        width: 39px;
+        height: 39px;
+        flex: 0 0 39px;
+        font-size: 22px;
+    }
+}
