@@ -1,0 +1,849 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nuestro Fundador | Gustavo Martínez Campos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/header.css">
+
+    <style>
+        :root {
+            --navy: #082f59;
+            --blue: #0b477b;
+            --teal: #188f94;
+            --ink: #24394e;
+            --paper: #f1f8fc;
+            --line: #dce8ee;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--paper);
+            color: var(--ink);
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .historia-container {
+            width: 100%;
+            max-width: 1500px;
+            margin: auto;
+            padding: 30px 35px;
+        }
+
+        /* PORTADA DEL FUNDADOR */
+
+        .fundador-hero {
+            display: grid;
+            grid-template-columns: 52% 48%;
+            min-height: 360px;
+            background: #e9f5fa;
+            overflow: hidden;
+        }
+
+        
+.fundador-hero-imagen {
+    height: 360px;
+    width: calc(100% + 25px);
+    margin-left: -75px;
+    background: #e9f5fa;
+    overflow: hidden;
+    position: relative;
+}
+
+.fundador-hero-imagen img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 35%;
+
+    /* Tonalidad azul institucional */
+    filter: none;
+}
+
+/* Degradado azul hacia blanco */
+.fundador-hero-imagen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    background: linear-gradient(
+        90deg,
+        rgba(8, 47, 89, 0.35) 0%,
+        rgba(11, 71, 123, 0.20) 45%,
+        rgba(233, 245, 250, 0.55) 75%,
+        #e9f5fa 100%
+    );
+}
+
+
+        .fundador-hero-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: stretch;
+    height: 100%;
+    min-height: 360px;
+    padding: 35px 45px;
+    box-sizing: border-box;
+}
+
+        .etiqueta {
+            color: var(--teal);
+            font-size: 18px;
+            font-weight: 700;
+            letter-spacing: 4px;
+            margin-bottom: 20px;
+        }
+
+        .etiqueta::after {
+            content: "";
+            display: block;
+            width: 110px;
+            height: 4px;
+            background: var(--teal);
+            margin-top: 15px;
+        }
+
+        .fundador-hero h1 {
+            font-family: 'Playfair Display', serif;
+            color: var(--navy);
+            font-size: clamp(36px, 5vw, 58px);
+            line-height: 1.05;
+            margin-bottom: 25px;
+        }
+
+        .fundador-cita {
+            border-left: 3px solid var(--teal);
+            padding-left: 20px;
+            font-size: 21px;
+            font-style: italic;
+            line-height: 1.55;
+            color: #40546a;
+        }
+
+        .fundador-cita span {
+            color: var(--teal);
+            font-family: Georgia, serif;
+            font-size: 55px;
+            font-weight: bold;
+            line-height: 0;
+            margin-right: 8px;
+        }
+
+        /* SECCIÓN VIDA Y LEGADO */
+
+        .seccion-vida {
+            display: grid;
+            grid-template-columns: 25% 45% 30%;
+            gap: 20px;
+            align-items: start;
+            padding: 38px 5px 30px;
+        }
+
+        .titulo-seccion h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--navy);
+            font-size: 38px;
+            line-height: 1.15;
+        }
+
+        .titulo-seccion::after {
+            content: "";
+            display: block;
+            width: 65px;
+            height: 5px;
+            background: var(--teal);
+            margin-top: 20px;
+        }
+
+        .texto-historia {
+            font-size: 15px;
+            line-height: 1.55;
+        }
+
+        .texto-historia p {
+            margin-bottom: 12px;
+        }
+
+        .foto-historia {
+            width: 100%;
+            height: 210px;
+            overflow: hidden;
+        }
+
+        .foto-historia img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: none;
+}
+
+        /* BLOQUE DE COMPROMISO */
+
+        .bloque-compromiso {
+            display: grid;
+            grid-template-columns: 36% 36% 28%;
+            gap: 0;
+            align-items: stretch;
+            margin: 0 5px 30px;
+        }
+
+        .bloque-compromiso .foto-historia {
+            height: 230px;
+        }
+
+        .cita-destacada {
+            background: #e5f3f8;
+            padding: 25px 28px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .cita-destacada .comillas {
+            color: var(--teal);
+            font-family: Georgia, serif;
+            font-size: 65px;
+            line-height: .7;
+        }
+
+        .cita-destacada p {
+            font-size: 17px;
+            line-height: 1.4;
+            font-weight: 700;
+            font-style: italic;
+            color: var(--navy);
+        }
+
+        .texto-compromiso {
+            padding: 25px 20px;
+            font-size: 15px;
+            line-height: 1.55;
+            display: flex;
+            align-items: center;
+        }
+
+        /* TRAYECTORIA */
+
+        .seccion-trayectoria {
+            display: grid;
+            grid-template-columns: 45% 55%;
+            gap: 25px;
+            align-items: center;
+            margin: 0 5px 30px;
+        }
+
+        .texto-lateral {
+            border-left: 3px solid var(--teal);
+            padding-left: 16px;
+            font-size: 15px;
+            line-height: 1.55;
+        }
+
+        .texto-lateral p {
+            margin-bottom: 12px;
+        }
+
+        .seccion-trayectoria .foto-historia {
+            height: 205px;
+        }
+
+        /* FAMILIA */
+
+        .seccion-familia {
+            display: grid;
+            grid-template-columns: 27% 25% 48%;
+            gap: 20px;
+            align-items: center;
+            margin: 0 5px 35px;
+        }
+
+        .seccion-familia .foto-historia {
+            height: 175px;
+        }
+
+        .seccion-familia .titulo-seccion h2 {
+            font-size: 32px;
+        }
+
+        .familia-texto {
+            border-left: 3px solid var(--teal);
+            padding-left: 18px;
+            font-size: 14px;
+            line-height: 1.55;
+        }
+
+        /* FRASE FINAL */
+
+        .frase-final {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            text-align: center;
+            padding: 10px 0 5px;
+            color: var(--navy);
+        }
+
+        .frase-final::before,
+        .frase-final::after {
+            content: "";
+            flex: 1;
+            max-width: 80px;
+            height: 3px;
+            background: var(--teal);
+        }
+
+        .frase-final .comillas {
+            color: var(--teal);
+            font-size: 60px;
+            font-family: Georgia, serif;
+            line-height: 0;
+        }
+
+        .frase-final p {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            font-weight: 700;
+            font-style: italic;
+            line-height: 1.4;
+        }
+
+        /* VOLVER AL INICIO */
+
+        .volver-inicio {
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        .volver-inicio a {
+            color: var(--teal);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .volver-inicio a:hover {
+            color: var(--navy);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 850px) {
+
+            .historia-container {
+                padding: 15px;
+            }
+
+            .fundador-hero {
+                grid-template-columns: 1fr;
+            }
+
+            .fundador-hero-imagen {
+                height: 300px;
+            }
+
+            .fundador-hero-texto {
+                padding: 30px 25px;
+            }
+
+            .seccion-vida {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .seccion-vida .titulo-seccion {
+                grid-column: 1 / -1;
+            }
+
+            .bloque-compromiso {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .texto-compromiso {
+                grid-column: 1 / -1;
+            }
+
+            .seccion-trayectoria {
+                grid-template-columns: 1fr;
+            }
+
+            .seccion-familia {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .familia-texto {
+                grid-column: 1 / -1;
+            }
+        }
+
+        @media (max-width: 550px) {
+
+            .historia-container {
+                padding: 10px;
+            }
+
+            .fundador-hero-imagen {
+                height: 250px;
+            }
+
+            .fundador-hero-texto {
+                padding: 25px 20px;
+            }
+
+            .fundador-hero h1 {
+                font-size: 39px;
+            }
+
+            .etiqueta {
+                font-size: 14px;
+            }
+
+            .fundador-cita {
+                font-size: 17px;
+            }
+
+            .seccion-vida,
+            .bloque-compromiso,
+            .seccion-trayectoria,
+            .seccion-familia {
+                grid-template-columns: 1fr;
+                gap: 18px;
+            }
+
+            .seccion-vida .titulo-seccion,
+            .texto-compromiso,
+            .familia-texto {
+                grid-column: auto;
+            }
+
+            .titulo-seccion h2 {
+                font-size: 34px;
+            }
+
+            .foto-historia,
+            .bloque-compromiso .foto-historia,
+            .seccion-trayectoria .foto-historia,
+            .seccion-familia .foto-historia {
+                height: 230px;
+            }
+
+            .cita-destacada {
+                min-height: 200px;
+            }
+
+            .texto-compromiso {
+                padding: 10px 5px;
+            }
+
+            .frase-final {
+                gap: 8px;
+            }
+
+            .frase-final p {
+                font-size: 18px;
+            }
+
+            .frase-final .comillas {
+                font-size: 40px;
+            }
+        }
+/* FOTOGRAFÍAS A COLOR */
+.historia-container img {
+    filter: none !important;
+}
+
+/* DEGRADADO BLANCO DE LA PORTADA */
+.fundador-hero-imagen::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+
+    background: linear-gradient(
+        90deg,
+        rgba(233, 245, 250, 0) 0%,
+        rgba(233, 245, 250, 0.05) 50%,
+        rgba(233, 245, 250, 0.65) 85%,
+        #e9f5fa 100%
+    );
+}
+
+
+/* PORTADA EN CELULARES: FOTO Y TEXTO LADO A LADO */
+@media (max-width: 550px) {
+
+    .fundador-hero {
+        display: grid;
+        grid-template-columns: 40% 60%;
+        min-height: 250px;
+        align-items: center;
+    }
+
+    .fundador-hero-imagen {
+        width: 100%;
+        height: 250px;
+        margin: 0;
+    }
+
+    .fundador-hero-texto {
+        min-height: 250px;
+        height: auto;
+        padding: 12px 9px;
+        justify-content: center;
+    }
+
+    .etiqueta {
+        font-size: 9px;
+        letter-spacing: 1px;
+        margin-bottom: 10px;
+    }
+
+    .etiqueta::after {
+        width: 55px;
+        height: 3px;
+        margin-top: 7px;
+    }
+
+    .fundador-hero h1 {
+        font-size: 21px;
+        line-height: 1.1;
+        margin-bottom: 12px;
+    }
+
+    .fundador-cita {
+        font-size: 11px;
+        line-height: 1.4;
+        padding-left: 8px;
+    }
+
+    .fundador-cita span {
+        font-size: 28px;
+    }
+}
+
+/* ==========================================
+   TIPOGRAFÍA UNIFICADA PARA CELULARES
+   ========================================== */
+
+@media (max-width: 550px) {
+
+    /* Título principal del fundador */
+    .fundador-hero-texto h1 {
+        font-size: 21px !important;
+        line-height: 1.1;
+    }
+
+    /* Títulos de todas las secciones */
+    .historia-container h2 {
+        font-size: 21px !important;
+        line-height: 1.15;
+    }
+
+    /* Subtítulos */
+    .historia-container h3 {
+        font-size: 16px !important;
+        line-height: 1.2;
+    }
+
+    /* Cuerpo de texto */
+    .historia-container p {
+        font-size: 12px !important;
+        line-height: 1.5;
+    }
+
+    /* Frases destacadas */
+    .historia-container blockquote {
+        font-size: 12px !important;
+        line-height: 1.5;
+    }
+
+    /* Títulos y textos de bloques especiales */
+    .historia-container .titulo-seccion {
+        font-size: 21px !important;
+    }
+}
+
+
+/* REDUCIR ESPACIOS EN VERSION CELULAR */
+@media (max-width: 550px) {
+
+    /* Acercar la primera sección a la portada */
+    .historia-container {
+        margin-top: 12px !important;
+        padding-top: 10px !important;
+    }
+
+    /* Reducir espacios de los títulos */
+    .historia-container h2 {
+        margin-top: 0 !important;
+        margin-bottom: 10px !important;
+        line-height: 1.08 !important;
+    }
+
+    /* Reducir espacio entre subtítulos y contenido */
+    .historia-container h3 {
+        margin-top: 12px !important;
+        margin-bottom: 7px !important;
+    }
+
+    /* Compactar párrafos */
+    .historia-container p {
+        margin-top: 7px !important;
+        margin-bottom: 10px !important;
+        line-height: 1.4 !important;
+    }
+
+    /* Reducir separación entre secciones */
+    .historia-container section {
+        margin-top: 15px !important;
+        margin-bottom: 18px !important;
+        padding-top: 5px !important;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="uegp-header" id="top">
+
+    <a class="uegp-brand" href="index.html" aria-label="U.E.G.P. N.º 172, inicio">
+
+        <img
+            src="ASSETS/img/logo-institucional-circular.png"
+            alt="Emblema circular institucional"
+        >
+
+        <span class="uegp-brand-copy">
+            <strong>Asociación Civil Prof. Gustavo Martínez Campos</strong>
+            <span>U.E.G.P. 172 - DEOLINDO BITTEL</span>
+        </span>
+
+    </a>
+
+    <nav class="uegp-menu" aria-label="Navegación principal">
+
+        <a href="index.html#top">Inicio</a>
+
+        <a class="active" href="historia.html">Institucional</a>
+
+        <a href="inscripciones.html">Inscripciones</a>
+
+        <a href="index.html#contacto">Contacto</a>
+
+    </nav>
+
+</header>
+
+<main class="historia-container">
+
+    <!-- PORTADA DEL FUNDADOR -->
+
+    <section class="fundador-hero">
+
+        <div class="fundador-hero-imagen">
+            <img
+                src="ASSETS/img/historia/fundador-principal.png"
+                alt="Gustavo Martínez Campos"
+            >
+        </div>
+
+        <div class="fundador-hero-texto">
+
+            <span class="etiqueta">NUESTRO FUNDADOR</span>
+
+            <h1>
+                Gustavo<br>
+                Martínez Campos
+            </h1>
+
+            <div class="fundador-cita">
+                <span>“</span>
+                Un hombre carismático, sencillo
+                y alegre, que encontró en la educación
+                su forma más noble de servir.
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SU VIDA Y SU LEGADO -->
+
+    <section class="seccion-vida">
+
+        <div class="titulo-seccion">
+            <h2>Su vida<br>y su legado</h2>
+        </div>
+
+        <div class="texto-historia">
+
+            <p>
+                Maestro de vocación, director de escuela y
+                formador de generaciones, supo enseñar con el
+                ejemplo, con palabra firme y con corazón generoso.
+            </p>
+
+            <p>
+                Fue exigente en el actuar y en la presencia,
+                convencido de que la disciplina y el respeto son
+                caminos hacia la dignidad. A la vez, fue compasivo
+                y cercano, siempre dispuesto a tender una mano, a
+                creer en la redención y en las segundas oportunidades
+                de las personas.
+            </p>
+
+        </div>
+
+        <div class="foto-historia">
+            <img
+                src="ASSETS/img/historia/fundador-alumnos.png"
+                alt="El fundador junto a estudiantes"
+                loading="lazy"
+            >
+        </div>
+
+    </section>
+
+
+    <!-- COMPROMISO SOCIAL -->
+
+    <section class="bloque-compromiso">
+
+        <div class="foto-historia">
+            <img
+                src="ASSETS/img/historia/fundador-comunidad.png"
+                alt="Gustavo Martínez Campos junto a integrantes de la comunidad"
+                loading="lazy"
+            >
+        </div>
+
+        <div class="cita-destacada">
+
+            <span class="comillas">“</span>
+
+            <p>
+                Comprometido con causas nobles, con los más necesitados
+                y con su comunidad, vivió su fe en la humanidad desde
+                la acción concreta: creó oportunidades donde no las había.
+            </p>
+
+        </div>
+
+        <div class="texto-compromiso">
+
+            Durante doce años de incansable entrega, levantó los
+            cimientos de esta casa educativa, brindando estudio
+            a quienes más lo necesitaban y trabajo digno a docentes,
+            administrativos y personal de maestranza.
+
+        </div>
+
+    </section>
+
+
+    <!-- SU TRAYECTORIA -->
+
+    <section class="seccion-trayectoria">
+
+        <div class="texto-lateral">
+
+            <p>
+                Político de carrera, líder de grandes masas y
+                hombre de convicciones firmes, llevó su voz a
+                donde fuera necesario para defender el valor del
+                esfuerzo, la educación y la justicia social.
+            </p>
+
+            <p>
+                Fue un entusiasta, un soñador y un trabajador
+                incansable, que creyó en la grandeza de cada persona.
+            </p>
+
+        </div>
+
+        <div class="foto-historia">
+            <img
+                src="ASSETS/img/historia/fundador-trayectoria.png"
+                alt="Gustavo Martínez Campos durante su trayectoria"
+                loading="lazy"
+            >
+        </div>
+
+    </section>
+
+
+    <!-- SU FAMILIA -->
+
+    <section class="seccion-familia">
+
+        <div class="foto-historia">
+            <img
+                src="ASSETS/img/historia/fundador-retrato.png"
+                alt="Retrato de Gustavo Martínez Campos"
+                loading="lazy"
+            >
+        </div>
+
+        <div class="titulo-seccion">
+            <h2>Su familia,<br>su gran orgullo</h2>
+        </div>
+
+        <div class="familia-texto">
+
+            Padre de tres hijas y dos hijos, supo transmitirles
+            los mismos valores que guiaron su vida: el respeto,
+            la fe, el trabajo y el amor por los demás.
+
+            Sus nietos, reflejo vivo de su espíritu alegre,
+            solidario y comprometido, son la continuidad de
+            su historia y la semilla de esperanza que él tanto
+            soñó ver florecer.
+
+        </div>
+
+    </section>
+
+
+    <!-- HOMENAJE FINAL -->
+
+    <section class="frase-final">
+
+        <span class="comillas">“</span>
+
+        <p>
+            Su huella permanece viva en esta institución,
+            que lleva en su corazón<br>
+            su nombre, sus valores, su familia y su sueño.
+        </p>
+
+    </section>
+
+
+    <div class="volver-inicio">
+        <a href="index.html">← VOLVER AL INICIO</a>
+    </div>
+
+</main>
+
+</body>
+</html>
