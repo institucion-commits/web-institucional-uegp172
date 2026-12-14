@@ -44,7 +44,10 @@ window.CARRERAS = [
           "Práctica Profesionalizante III"
         ]
       }
-    ]
+    ],
+    "annex": "ANEXO E.E.P. N.º 518",
+    "address": "Carlos Tejedor y Álvarez Jonte",
+    "schedule": "Turno vespertino · 18:00 a 22:30 hs (horario aproximado)"
   },
   {
     "id": "carrera-03",
@@ -96,7 +99,10 @@ window.CARRERAS = [
           "Práctica Profesionalizante III"
         ]
       }
-    ]
+    ],
+    "annex": "ANEXO E.E.P. N.º 518",
+    "address": "Carlos Tejedor y Álvarez Jonte",
+    "schedule": "Turno vespertino · 18:00 a 22:30 hs (horario aproximado)"
   },
   {
     "id": "carrera-05",
@@ -142,7 +148,10 @@ window.CARRERAS = [
           "Pràctica III"
         ]
       }
-    ]
+    ],
+    "annex": "ANEXO E.E.S. N.º 60",
+    "address": "Pedro Freschi 139",
+    "schedule": "Turno vespertino · 18:00 a 22:30 hs (horario aproximado)"
   },
   {
     "id": "carrera-06",
@@ -189,7 +198,10 @@ window.CARRERAS = [
           "Práctica Profesional III"
         ]
       }
-    ]
+    ],
+    "annex": "ANEXO E.E.S. N.º 75",
+    "address": "Falucho 450",
+    "schedule": "Turno vespertino · 18:00 a 22:30 hs (horario aproximado)"
   },
   {
     "id": "carrera-10",
@@ -252,7 +264,10 @@ window.CARRERAS = [
           "Residencia Pedagógica"
         ]
       }
-    ]
+    ],
+    "annex": "ANEXO E.E.S. N.º 75",
+    "address": "Falucho 450",
+    "schedule": "Turno vespertino · 18:00 a 22:30 hs (horario aproximado)"
   },
   {
     "id": "carrera-11",
@@ -298,7 +313,10 @@ window.CARRERAS = [
           "Práctica Profesional II"
         ]
       }
-    ]
+    ],
+    "annex": "ANEXO E.E.P. N.º 518",
+    "address": "Carlos Tejedor y Álvarez Jonte",
+    "schedule": "Turno vespertino · 18:00 a 22:30 hs (horario aproximado)"
   },
   {
     "id": "carrera-12",
@@ -352,7 +370,10 @@ window.CARRERAS = [
           "Práctica Profesionalizante III"
         ]
       }
-    ]
+    ],
+    "annex": "ANEXO E.E.S. N.º 60",
+    "address": "Pedro Freschi 139",
+    "schedule": "Turno vespertino · 18:00 a 22:30 hs (horario aproximado)"
   },
   {
     "id": "carrera-13",
@@ -403,6 +424,9 @@ window.CARRERAS = [
           "Práctica Profesionalizante III: Comunicación Empresarial"
         ]
       }
-    ]
+    ],
+    "annex": "ANEXO E.E.P. N.º 518",
+    "address": "Carlos Tejedor y Álvarez Jonte",
+    "schedule": "Turno vespertino · 18:00 a 22:30 hs (horario aproximado)"
   }
 ];

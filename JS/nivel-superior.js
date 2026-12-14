@@ -44,7 +44,7 @@
       return matchesText && matchesCategory;
     });
     grid.innerHTML = filtered.map(c => {
-      return `<a class="career-card" href="carrera.html?id=${encodeURIComponent(c.id)}"><div class="card-image"><img src="${photos[c.id] || ''}" alt="Fotografía ilustrativa de ${c.title}" loading="lazy" onerror="this.parentElement.classList.add('image-fallback');this.remove()"><span class="duration-tag">${c.duration}</span></div><div class="card-body"><span class="card-kicker">TECNICATURA / PROFESORADO</span><h3>${c.title}</h3><span class="card-link">Ver plan de estudios <b>↗</b></span></div></a>`;
+      return `<a class="career-card" href="carrera.html?id=${encodeURIComponent(c.id)}"><div class="card-image"><img src="${photos[c.id] || ''}" alt="Fotografía ilustrativa de ${c.title}" loading="lazy" onerror="this.parentElement.classList.add('image-fallback');this.remove()"><span class="duration-tag">${c.duration}</span></div><div class="card-body"><span class="card-kicker">TECNICATURA / PROFESORADO</span><h3>${c.title}</h3><div class="career-meta"><p><strong>${c.annex}</strong></p><p>⌖ ${c.address}</p><p>◷ ${c.schedule}</p></div><span class="card-link">Ver plan de estudios <b>↗</b></span></div></a>`;
     }).join('');
     count.textContent = `${filtered.length} ${filtered.length === 1 ? 'carrera' : 'carreras'}`;
     empty.hidden = filtered.length > 0;
